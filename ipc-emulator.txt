@@ -1,0 +1,1 @@
+sys v ipc emulator: control_pipe_fd = 104, ipc_domain = com.ludashi.benchmark
